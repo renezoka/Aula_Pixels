@@ -1,0 +1,16 @@
+CRIAR UMA PAGINA PARA CADA LINK DA BARRA DE NAVEGAÇÃO
+
+✔ Cada pagina deve conter o nome da aba corretamente
+
+✔ O nome da pagina deve ser o mesmo nome do link de navegação
+
+✔ Cada página deve ter uma tag de titulo "h1" correspondente a pagina
+
+- Na pagina de preços, criar uma estrutura de tabela simples para representar os planos:
+* Basico
+* Intermediario
+* pro
+* ultra
+* botao de comprar
+
+✔ A barra de navegação, deve se repetir em todas as paginas para o usuario navegar entre elas (voltar)
