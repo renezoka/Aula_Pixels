@@ -1,0 +1,32 @@
+html{
+    background-color: #607363;
+    font-family: "Roboto", sans-serif;
+}
+
+.box {
+    background-color: aquamarine;
+}
+.topbar{
+    background-color: #FF9F5F;
+}
+
+.topbar h1{
+    align-self: center;
+    text-align: center;
+    font-size: 50px;
+}
+
+.topbar nav ul{
+    background-color: rgba(255, 255, 255);
+}
+
+.topbar ul{
+    background-color: rgb(255, 182, 87);
+}
+
+.topbar a {
+    color: hsla(0, 0%, 15%, 0.993);
+}
+.topbar li {
+    color: rgb(#ff0000);
+}
